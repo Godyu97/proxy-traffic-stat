@@ -1,0 +1,4 @@
+# build outputs
+proxy-traffic-collector
+proxy-traffic-stat
+*.o
